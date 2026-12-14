@@ -1,0 +1,4 @@
+Scenario,Likelihood,Severity,Score,Proposed action,Verification
+External disclosure,3,3,9,Restrict network access and require MFA,Review approved paths and authentication records
+Accidental deletion by staff,2,3,6,Limit delete rights and test recovery,Compare role assignments and restore results
+Unauthorized customer change,1,3,3,Enforce record ownership,Review cross-account denial test

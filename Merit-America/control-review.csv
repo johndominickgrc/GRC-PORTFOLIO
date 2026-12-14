@@ -1,0 +1,15 @@
+Exercise item,Control area,Scenario response,Proposed evidence request
+1,Asset classification,No,Asset register with owners and sensitivity labels
+2,Least privilege,No,Approved roles compared with assigned access
+3,Separation of duties,No,Transaction creator and approver records
+4,Payment data encryption,No,Coverage report for payment data stores
+5,Intrusion detection,No,Alert test with analyst receipt
+6,Firewall monitoring,Yes,Rule review and monitoring record
+7,Antivirus monitoring,Yes,Current endpoint coverage report
+8,Disaster recovery,No,Approved recovery plan and exercise record
+9,Critical backups,No,Backup record and successful restore test
+10,Password strength,No,Effective account policy sample
+11,Central password management,No,Enrollment and exception report
+12,Physical safeguards,Yes,Facility inspection record
+13,EU breach notification process,Yes,Timed notification exercise
+14,Privacy procedures,Yes,Sampled privacy request and disposition
