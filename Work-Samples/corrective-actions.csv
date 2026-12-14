@@ -1,0 +1,5 @@
+Sample ID,Evidence,Owner role,Action,Milestone,Closure criterion,Status
+A01,E01,Linux engineer,Compare effective policy with requirement,Day 5,Reviewer confirms effective policy and successful retest,Open
+A02,E02,SOC analyst,Trace approved test event,Day 7,Matching source event and alert receipt recorded,Open
+A03,E03,Service owner,Obtain approval for isolated restore,Day 14,Timed exercise meets approved recovery targets,Pending approval
+A04,E04,Platform lead,Review integrity exceptions,Day 5,Reviewer records disposition for each change,Open

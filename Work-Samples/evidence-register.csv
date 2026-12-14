@@ -1,0 +1,5 @@
+Sample ID,Practice,Fictional evidence,Supports,Still needed
+E01,Firewall,Backend configuration excerpt,Backend selected,Active policy and rule retest
+E02,Monitoring,Device inventory record,Inventory received,Correlated security event and alert
+E03,Recovery,Snapshot catalog entry,Copy exists,Timed recovery and service validation
+E04,Integrity,Completed AIDE report,Check ran,Review of reported changes
